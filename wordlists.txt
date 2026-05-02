@@ -1,0 +1,9 @@
+# MCP Fingerprint - Path Wordlist
+# One path per line. Lines starting with # are ignored.
+
+/mcp
+/sse
+/
+/api/mcp
+/v1/mcp
+/api/v1/mcp
